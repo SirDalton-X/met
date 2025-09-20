@@ -9,7 +9,7 @@ def main():
     
     # For the real target:
     host = '34.252.33.37'
-    port = 31276
+    port = 32490
     p = remote(host, port)
     # Configure pwntools context for correct shellcode assembly
     context.update(arch='amd64', os='linux')
